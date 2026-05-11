@@ -729,7 +729,7 @@
                         }
                       },
                       "PositionProvider": null,
-                      "Duration": 5.0,
+                      "Duration": 3.0,
                       "AnimationCurve": {
                         "Keys": [
                           {
@@ -766,12 +766,63 @@
                       "AudioData": {
                         "$id": "130",
                         "$type": "VRBuilder.Core.Audio.ResourceAudio, VRBuilder.Core",
-                        "ResourcesPath": "ENTRER TO EXPERIENCE"
+                        "ResourcesPath": "menu"
                       },
                       "ExecutionStages": 1,
                       "Volume": 1.0,
                       "Metadata": null,
                       "IsBlocking": true
+                    }
+                  },
+                  {
+                    "$id": "131",
+                    "$type": "VRBuilder.Core.Behaviors.ScalingBehavior, VRBuilder.Core",
+                    "Data": {
+                      "$id": "132",
+                      "$type": "VRBuilder.Core.Behaviors.ScalingBehavior+EntityData, VRBuilder.Core",
+                      "Targets": {
+                        "$id": "133",
+                        "$type": "VRBuilder.Core.SceneObjects.MultipleSceneObjectReference, VRBuilder.Core",
+                        "guids": {
+                          "$id": "134",
+                          "$type": "System.Collections.Generic.List`1[[System.Guid, mscorlib]], mscorlib",
+                          "$values": [
+                            "9aa117c1-6eaa-46aa-a714-5d1da73c49fd"
+                          ]
+                        }
+                      },
+                      "Target": null,
+                      "TargetScale": {
+                        "x": 0.5,
+                        "y": 0.5,
+                        "z": 0.5
+                      },
+                      "Duration": 5.0,
+                      "AnimationCurve": {
+                        "Keys": [
+                          {
+                            "Time": 0.0,
+                            "Value": 0.0,
+                            "InTangent": 0.0,
+                            "OutTangent": 1.0,
+                            "InWeight": 0.0,
+                            "OutWeight": 0.0,
+                            "WeightedMode": 0
+                          },
+                          {
+                            "Time": 1.0,
+                            "Value": 1.0,
+                            "InTangent": 1.0,
+                            "OutTangent": 0.0,
+                            "InWeight": 0.0,
+                            "OutWeight": 0.0,
+                            "WeightedMode": 0
+                          }
+                        ],
+                        "PreWrapMode": 8,
+                        "PostWrapMode": 8
+                      },
+                      "Metadata": null
                     }
                   }
                 ]
@@ -779,32 +830,32 @@
             }
           },
           "Transitions": {
-            "$id": "131",
+            "$id": "135",
             "$type": "VRBuilder.Core.TransitionCollection, VRBuilder.Core",
             "Data": {
-              "$id": "132",
+              "$id": "136",
               "$type": "VRBuilder.Core.TransitionCollection+EntityData, VRBuilder.Core",
               "Transitions": {
-                "$id": "133",
+                "$id": "137",
                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.ITransition, VRBuilder.Core]], mscorlib",
                 "$values": [
                   {
-                    "$id": "134",
+                    "$id": "138",
                     "$type": "VRBuilder.Core.Transition, VRBuilder.Core",
                     "Data": {
-                      "$id": "135",
+                      "$id": "139",
                       "$type": "VRBuilder.Core.Transition+EntityData, VRBuilder.Core",
                       "Conditions": {
-                        "$id": "136",
+                        "$id": "140",
                         "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.Conditions.ICondition, VRBuilder.Core]], mscorlib",
                         "$values": []
                       },
                       "TargetStep": {
-                        "$id": "137",
+                        "$id": "141",
                         "$type": "VRBuilder.Core.Serialization.NewtonsoftJsonProcessSerializerV4+Wrapper+StepRef, VRBuilder.Core",
                         "LifeCycle": null,
                         "StepMetadata": {
-                          "$id": "138",
+                          "$id": "142",
                           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
                           "Position": {
                             "x": 0.0,
@@ -818,20 +869,20 @@
                       "Mode": null,
                       "IsCompleted": false,
                       "Metadata": {
-                        "$id": "139",
+                        "$id": "143",
                         "$type": "VRBuilder.Core.Metadata, VRBuilder.Core",
                         "values": {
-                          "$id": "140",
+                          "$id": "144",
                           "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib",
                           "Conditions": {
-                            "$id": "141",
+                            "$id": "145",
                             "$type": "System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib",
                             "VRBuilder.Core.Attributes.FoldableAttribute": true,
                             "VRBuilder.Core.Attributes.ReorderableListOfAttribute": {
-                              "$id": "142",
+                              "$id": "146",
                               "$type": "VRBuilder.Core.Attributes.ListOfAttribute+Metadata, VRBuilder.Core",
                               "ChildAttributes": {
-                                "$id": "143",
+                                "$id": "147",
                                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.Attributes.MetadataAttribute, VRBuilder.Core]], mscorlib",
                                 "$values": [
                                   {
@@ -846,13 +897,13 @@
                                 ]
                               },
                               "ChildMetadata": {
-                                "$id": "144",
+                                "$id": "148",
                                 "$type": "System.Collections.Generic.List`1[[System.Collections.Generic.Dictionary`2[[System.String, mscorlib],[System.Object, mscorlib]], mscorlib]], mscorlib",
                                 "$values": []
                               }
                             },
                             "VRBuilder.Core.Attributes.ExtendableListAttribute": {
-                              "$id": "145",
+                              "$id": "149",
                               "$type": "VRBuilder.Core.Attributes.ExtendableListAttribute+SerializedTypeWrapper, VRBuilder.Core",
                               "Type": "VRBuilder.Core.Conditions.ICondition, VRBuilder.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
                             }
@@ -867,25 +918,25 @@
           },
           "Mode": null,
           "ToUnlock": {
-            "$id": "146",
+            "$id": "150",
             "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.Behaviors.LockablePropertyReference, VRBuilder.Core]], mscorlib",
             "$values": []
           },
           "TagsToUnlock": {
-            "$id": "147",
+            "$id": "151",
             "$type": "System.Collections.Generic.Dictionary`2[[System.Guid, mscorlib],[System.Collections.Generic.IEnumerable`1[[System.Type, mscorlib]], mscorlib]], mscorlib"
           },
           "GroupsToUnlock": {
-            "$ref": "147"
+            "$ref": "151"
           },
           "Metadata": null
         }
       },
       {
-        "$id": "148",
+        "$id": "152",
         "$type": "VRBuilder.Core.Step, VRBuilder.Core",
         "StepMetadata": {
-          "$id": "149",
+          "$id": "153",
           "$type": "VRBuilder.Core.StepMetadata, VRBuilder.Core",
           "Position": {
             "x": 560.8,
@@ -895,25 +946,25 @@
           "Guid": "1cf8ff1c-5668-47d0-8091-1f1bf8e0a8a5"
         },
         "Data": {
-          "$id": "150",
+          "$id": "154",
           "$type": "VRBuilder.Core.Step+EntityData, VRBuilder.Core",
           "Name": "End Chapter",
           "Description": null,
           "Behaviors": {
-            "$id": "151",
+            "$id": "155",
             "$type": "VRBuilder.Core.BehaviorCollection, VRBuilder.Core",
             "Data": {
-              "$id": "152",
+              "$id": "156",
               "$type": "VRBuilder.Core.BehaviorCollection+EntityData, VRBuilder.Core",
               "Behaviors": {
-                "$id": "153",
+                "$id": "157",
                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.Behaviors.IBehavior, VRBuilder.Core]], mscorlib",
                 "$values": [
                   {
-                    "$id": "154",
+                    "$id": "158",
                     "$type": "VRBuilder.Core.Behaviors.GoToChapterBehavior, VRBuilder.Core",
                     "Data": {
-                      "$id": "155",
+                      "$id": "159",
                       "$type": "VRBuilder.Core.Behaviors.GoToChapterBehavior+EntityData, VRBuilder.Core",
                       "ChapterGuid": "00000000-0000-0000-0000-000000000000",
                       "Metadata": null
@@ -924,23 +975,23 @@
             }
           },
           "Transitions": {
-            "$id": "156",
+            "$id": "160",
             "$type": "VRBuilder.Core.TransitionCollection, VRBuilder.Core",
             "Data": {
-              "$id": "157",
+              "$id": "161",
               "$type": "VRBuilder.Core.TransitionCollection+EntityData, VRBuilder.Core",
               "Transitions": {
-                "$id": "158",
+                "$id": "162",
                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.ITransition, VRBuilder.Core]], mscorlib",
                 "$values": [
                   {
-                    "$id": "159",
+                    "$id": "163",
                     "$type": "VRBuilder.Core.Transition, VRBuilder.Core",
                     "Data": {
-                      "$id": "160",
+                      "$id": "164",
                       "$type": "VRBuilder.Core.Transition+EntityData, VRBuilder.Core",
                       "Conditions": {
-                        "$id": "161",
+                        "$id": "165",
                         "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.Conditions.ICondition, VRBuilder.Core]], mscorlib",
                         "$values": []
                       },
@@ -956,16 +1007,16 @@
           },
           "Mode": null,
           "ToUnlock": {
-            "$id": "162",
+            "$id": "166",
             "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.Behaviors.LockablePropertyReference, VRBuilder.Core]], mscorlib",
             "$values": []
           },
           "TagsToUnlock": {
-            "$id": "163",
+            "$id": "167",
             "$type": "System.Collections.Generic.Dictionary`2[[System.Guid, mscorlib],[System.Collections.Generic.IEnumerable`1[[System.Type, mscorlib]], mscorlib]], mscorlib"
           },
           "GroupsToUnlock": {
-            "$ref": "163"
+            "$ref": "167"
           },
           "Metadata": null
         }
@@ -973,27 +1024,27 @@
     ]
   },
   "Process": {
-    "$id": "164",
+    "$id": "168",
     "$type": "VRBuilder.Core.Process, VRBuilder.Core",
     "CurrentStep": null,
     "ProcessMetadata": {
-      "$id": "165",
+      "$id": "169",
       "$type": "VRBuilder.Core.ProcessMetadata, VRBuilder.Core",
       "StringLocalizationTable": null,
       "Guid": "4b28d836-f14a-45be-b100-e6622251b645"
     },
     "Data": {
-      "$id": "166",
+      "$id": "170",
       "$type": "VRBuilder.Core.Process+EntityData, VRBuilder.Core",
       "Chapters": {
-        "$id": "167",
+        "$id": "171",
         "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.IChapter, VRBuilder.Core]], mscorlib",
         "$values": [
           {
-            "$id": "168",
+            "$id": "172",
             "$type": "VRBuilder.Core.Chapter, VRBuilder.Core",
             "ChapterMetadata": {
-              "$id": "169",
+              "$id": "173",
               "$type": "VRBuilder.Core.ChapterMetadata, VRBuilder.Core",
               "LastSelectedStep": null,
               "EntryNodePosition": {
@@ -1002,29 +1053,29 @@
               },
               "Guid": "ecc170bc-2cde-427e-a5e6-c0f99f5a7b46",
               "ViewTransform": {
-                "$id": "170",
+                "$id": "174",
                 "$type": "VRBuilder.Core.ViewTransform, VRBuilder.Core",
                 "Position": {
-                  "x": 573.6,
-                  "y": 175.2,
+                  "x": 570.4,
+                  "y": 162.4,
                   "z": 0.0
                 },
                 "Scale": {
-                  "x": 0.7561437,
-                  "y": 0.7561437,
+                  "x": 0.657516241,
+                  "y": 0.657516241,
                   "z": 1.0
                 }
               }
             },
             "Data": {
-              "$id": "171",
+              "$id": "175",
               "$type": "VRBuilder.Core.Chapter+EntityData, VRBuilder.Core",
               "Name": "Chapter 2",
               "FirstStep": {
                 "$ref": "4"
               },
               "Steps": {
-                "$id": "172",
+                "$id": "176",
                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.IStep, VRBuilder.Core]], mscorlib",
                 "$values": [
                   {
@@ -1041,10 +1092,10 @@
             }
           },
           {
-            "$id": "173",
+            "$id": "177",
             "$type": "VRBuilder.Core.Chapter, VRBuilder.Core",
             "ChapterMetadata": {
-              "$id": "174",
+              "$id": "178",
               "$type": "VRBuilder.Core.ChapterMetadata, VRBuilder.Core",
               "LastSelectedStep": null,
               "EntryNodePosition": {
@@ -1053,7 +1104,7 @@
               },
               "Guid": "835b1add-64f3-4081-9f1c-9983a3a39de6",
               "ViewTransform": {
-                "$id": "175",
+                "$id": "179",
                 "$type": "VRBuilder.Core.ViewTransform, VRBuilder.Core",
                 "Position": {
                   "x": 400.0,
@@ -1068,14 +1119,14 @@
               }
             },
             "Data": {
-              "$id": "176",
+              "$id": "180",
               "$type": "VRBuilder.Core.Chapter+EntityData, VRBuilder.Core",
               "Name": "Chapter 2",
               "FirstStep": {
                 "$ref": "84"
               },
               "Steps": {
-                "$id": "177",
+                "$id": "181",
                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.IStep, VRBuilder.Core]], mscorlib",
                 "$values": [
                   {
@@ -1085,17 +1136,17 @@
                     "$ref": "116"
                   },
                   {
-                    "$ref": "148"
+                    "$ref": "152"
                   }
                 ]
               }
             }
           },
           {
-            "$id": "178",
+            "$id": "182",
             "$type": "VRBuilder.Core.Chapter, VRBuilder.Core",
             "ChapterMetadata": {
-              "$id": "179",
+              "$id": "183",
               "$type": "VRBuilder.Core.ChapterMetadata, VRBuilder.Core",
               "LastSelectedStep": null,
               "EntryNodePosition": {
@@ -1104,7 +1155,7 @@
               },
               "Guid": "b9e73082-fae1-43c4-b8b3-8aad53a12cde",
               "ViewTransform": {
-                "$id": "180",
+                "$id": "184",
                 "$type": "VRBuilder.Core.ViewTransform, VRBuilder.Core",
                 "Position": {
                   "x": 400.0,
@@ -1119,12 +1170,12 @@
               }
             },
             "Data": {
-              "$id": "181",
+              "$id": "185",
               "$type": "VRBuilder.Core.Chapter+EntityData, VRBuilder.Core",
               "Name": "Chapter 3",
               "FirstStep": null,
               "Steps": {
-                "$id": "182",
+                "$id": "186",
                 "$type": "System.Collections.Generic.List`1[[VRBuilder.Core.IStep, VRBuilder.Core]], mscorlib",
                 "$values": []
               }
@@ -1133,7 +1184,7 @@
         ]
       },
       "FirstChapter": {
-        "$ref": "168"
+        "$ref": "172"
       },
       "Name": "My VR Process",
       "Mode": null,
